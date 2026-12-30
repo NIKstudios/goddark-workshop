@@ -1,0 +1,37 @@
+name: Proponi una mod
+description: Manda la tua mod per il Workshop di Goddark e i Dildi
+title: "[MOD] "
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: Nome della mod
+    validations:
+      required: true
+  - type: input
+    id: autore
+    attributes:
+      label: Autore
+      description: Il nome che vuoi vedere nel Workshop
+    validations:
+      required: true
+  - type: textarea
+    id: descrizione
+    attributes:
+      label: Cosa fa la mod
+  - type: textarea
+    id: file
+    attributes:
+      label: File della mod
+      description: Trascina qui il file .zip preparato dal gioco e aspetta che finisca di caricarsi
+    validations:
+      required: true
+  - type: checkboxes
+    id: regole
+    attributes:
+      label: Conferme
+      options:
+        - label: Immagini, suoni e modelli sono miei o liberi da diritti
+          required: true
+        - label: So che la mod verrà controllata e potrebbe non essere pubblicata
+          required: true

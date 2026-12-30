@@ -1,0 +1,16 @@
+{
+  "mod": [
+    {
+      "autore": "NIKstudios",
+      "descrizione": "Una mappa di Sopravvivenza al neon, grande come quelle del gioco.",
+      "dimensione": 13997916,
+      "icona": "https://raw.githubusercontent.com/NIKstudios/goddark-workshop/main/icone/mappa_neon.png",
+      "id": "mappa_neon",
+      "nome": "Mappa Neon",
+      "script": false,
+      "sha256": "c206ebef217de192fa5d199c37c20154b4335d884df60750c9bf92aff9cfd245",
+      "url": "https://github.com/NIKstudios/goddark-workshop/releases/download/mod/mappa_neon-1.0-c206eb.gmod",
+      "versione": "1.0"
+    }
+  ]
+}
